@@ -7,6 +7,7 @@
 * Chip-seq
 * RRBS
 * MeDIP
+
 Now, the frame contains several tools that widely used in next generation sequencing data analysis:
 * fastqc
 * cutadapte
@@ -16,4 +17,5 @@ Now, the frame contains several tools that widely used in next generation sequen
 * bowtie2
 * BWA
 * HTSeq
+
 In this frame, your does not know much about the tools' parameter, we set the this default by our experience in illumina sequencing platform(Hiseq2000, Hiseq2500, HiseqX).
