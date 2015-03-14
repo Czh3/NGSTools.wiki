@@ -1,4 +1,8 @@
 #Welcome to the NGSTools wiki!
+
+####With its unprecedented throughput, scalability, and speed, next-generation sequencing enables researchers to study biological systems at a level never before possible.
+####Today's complex genomic research questions demand a depth of information beyond the capacity of traditional DNA sequencing technologies. Next-generation sequencing has filled that gap and become an everyday research tool to address these questions.
+### DATA ANANLYSIS
 ### This is a frame to help you build your NGS pipeline easily.
 ##### We are aiming to save your time of leaning using the NGS tools. And help you to build these pipelines:
 * WGS
