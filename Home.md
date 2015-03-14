@@ -25,3 +25,7 @@ Now, the frame contains several tools that widely used in next generation sequen
 * DESeq2
 
 In this frame, your does not know much about the tools' parameter, we set the this default by our experience in illumina sequencing platform(Hiseq2000, Hiseq2500, HiseqX).
+
+...bash 
+python2.7 ~/bin/NGSTools/RNA_pipeline.py --sampleList sample.list\ -d raw -o pipe_out -c ~/.mouse.cfg\ -a 1,2 
+...
